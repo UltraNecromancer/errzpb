@@ -1,0 +1,12 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+**
+!source/
+!source/backend/
+!source/backend/zhixing/
+!source/backend/zhixing/**
+!frontend-dist/
+!frontend-dist/**
+!deploy/
+!deploy/**
+**/__pycache__/
+**/*.py[cod]
